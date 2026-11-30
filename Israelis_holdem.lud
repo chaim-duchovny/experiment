@@ -125,32 +125,32 @@
 (define "MyCount" ("HandCount" Mover))
 (define "OppCount" ("HandCount" Next))
 
-(define "TakeFree"
-    (forEach Site #1
-        (if (is Occupied (site))
-            (move
-                (from (site))
-                (to (handSite Mover ("MyCount")))
-            )
+// Deal: each player is dealt, at random and without replacement, 2 tiles from Group A (doubles,
+// sites 26..32), 2 from Group B (zeros, sites 33..38) and 4 from Group C (rest, sites 39..53).
+// The dealing order is fixed by the size of the mover's hand: tiles 1-2 from A, 3-4 from B,
+// 5-8 from C. The 12 tiles left (3 A, 2 B, 7 C) stay undealt and secret.
+(define "DealGroup"
+    (if (< ("MyCount") 2)
+        (sites {26..32})
+        (if (< ("MyCount") 4)
+            (sites {33..38})
+            (sites {39..53})
         )
     )
 )
 
-(define "TakeLocked"
-    (forEach Site #1
-        (if (is Occupied (site))
-            (move
-                (from (site))
-                (to (handSite Mover ("MyCount")))
-                (then (set Var #2 (mover)))
-            )
+(define "DealOne"
+    (forEach Site (sites Random (forEach ("DealGroup") if:(is Occupied (site))) num:1)
+        (move
+            (from (site))
+            (to (handSite Mover ("MyCount")))
         )
     )
 )
 
-// Played tiles are moved onto a visible shared "Played" hand, sites 82..109
+// Played tiles are moved onto a visible shared "Played" hand, sites 70..97
 (define "PlayedCount"
-    (count Sites in:(forEach (sites {82..109}) if:(is Occupied (site))))
+    (count Sites in:(forEach (sites {70..97}) if:(is Occupied (site))))
 )
 
 // ---------------------------------------------------------------------------
@@ -175,11 +175,11 @@
         ("EntryStepOK"
             (if (= (mapEntry "TX" #1) 0) (mapEntry "TY" #1) (mapEntry "TX" #1))
         )
-        (and
+        (and {
             (> (mapEntry "TX" #1) 0)
             (not (= (mapEntry "TX" #1) (mapEntry "TY" #1)))
             ("EntryStepOK" (mapEntry "TY" #1))
-        )
+        })
     )
 )
 
@@ -209,7 +209,7 @@
         (if (and (is Occupied (site)) ("TileAllowed" (what at:(site))))
             (move
                 (from (site))
-                (to (+ 79 (what at:(site))))
+                (to (+ 67 (what at:(site))))
                 (then
                     (set Var "TA" (mapEntry "TX" (what at:(last To)))
                         (then
@@ -241,25 +241,31 @@
     )
 )
 
-(define "AllPlayed" (= 28 ("PlayedCount")))
+// A round is 16 played tiles (8 per player)
+(define "AllPlayed" (= 16 ("PlayedCount")))
 (define "AnyPlayed" (> ("PlayedCount") 0))
 
 (define "HandsEmpty" (and (= ("HandCount" P1) 0) (= ("HandCount" P2) 0)))
 
-(define "SharedEmpty"
-    (= 0 (count Sites in:(forEach (sites {26..53}) if:(is Occupied (site)))))
+(define "SharedCount"
+    (count Sites in:(forEach (sites {26..53}) if:(is Occupied (site))))
 )
+(define "SharedEmpty" (= 0 ("SharedCount")))
 
-// Remove ONE played tile per move
+// Re-deal cleanup: after the 16th tile, hands are empty but played and undealt tiles remain
+(define "Cleanup" (and "HandsEmpty" (not (= 28 ("SharedCount")))))
+
+// Remove ONE tile per move, from the played area or the undealt tiles
 (define "ClearOne"
-    (forEach Site (sites {82..109})
+    (forEach Site (union (sites {26..53}) (sites {70..97}))
         (if (is Occupied (site))
             (move Remove (site) (then (moveAgain)))
         )
     )
 )
 
-// Put the 28 tiles back on the shared hands and alternate starting player for next playing phase
+// Everything is cleared: put all 28 tiles back on the shared hands and alternate the starting
+// player for the next dealing and playing phase
 (define "Refill"
     (move Add (piece "T000") (to 26)
         (then
@@ -291,17 +297,14 @@
                 (add (piece "T450") (to 51))
                 (add (piece "T460") (to 52))
                 (add (piece "T560") (to 53))
-                (set Var "LA" 0)
-                (set Var "LB" 0)
                 (set Var "Owner" 0)
                 (set Var "Prog" 0)
                 (set Var "Rounds" (+ (var "Rounds") 1))
-                // Alternate starting player for the Playing phase (Even rounds = P1 starts, Odd rounds = P2 starts)
-                (if (= 1 (% (var "Rounds") 2))
-                    (set NextPlayer P2)
-                    (set NextPlayer P1)
+                // Alternate starting player (odd rounds = P2 starts, even rounds = P1 starts):
+                // keep the turn only if the mover is the intended starter, otherwise pass it
+                (if (= (mover) (if (= 1 (% (var "Rounds") 2)) 2 1))
+                    (moveAgain)
                 )
-                (moveAgain)
             })
         )
     )
@@ -317,11 +320,11 @@
         (hand Shared size:6)   // sites 33..38  = Group B (zeros)
         (hand Shared size:15)  // sites 39..53  = Group C (rest)
         
-        (hand P1 size:14)
-        (hand P2 size:14)
-        (hand Shared size:7)   // sites 82..88   = Played, row A (doubles)
-        (hand Shared size:6)   // sites 89..94   = Played, row B (zeros)
-        (hand Shared size:15)  // sites 95..109  = Played, row C (rest)
+        (hand P1 size:8)
+        (hand P2 size:8)
+        (hand Shared size:7)   // sites 70..76   = Played, row A (doubles)
+        (hand Shared size:6)   // sites 77..82   = Played, row B (zeros)
+        (hand Shared size:15)  // sites 83..97   = Played, row C (rest)
         
         (regions P1 { 20..25 })
         (regions P2 { 7..12 })
@@ -377,36 +380,20 @@
         })
         
         phases:{
-            (phase "Selection"
+            (phase "Dealing"
                 (play
-                    (if "AnyPlayed"
-                        ("ClearOne")
-                        (if (and "HandsEmpty" "SharedEmpty")
+                    (if (and {"HandsEmpty" "SharedEmpty" (not "AnyPlayed")})
                         ("Refill")
-                        (if (< ("MyCount") 14)
-                            (or {
-                                (if
-                                    (or
-                                        (not (= (var "LA") (mover)))
-                                        (>= ("OppCount") 14)
-                                    )
-                                    ("TakeLocked" (sites {26..32}) "LA")
-                                )
-                                (if
-                                    (or
-                                        (not (= (var "LB") (mover)))
-                                        (>= ("OppCount") 14)
-                                    )
-                                    ("TakeLocked" (sites {33..38}) "LB")
-                                )
-                                ("TakeFree" (sites {39..53}))
-                            })
-                        )
+                        (if "Cleanup"
+                            ("ClearOne")
+                            (if (< ("MyCount") 8)
+                                ("DealOne")
+                            )
                         )
                     )
                 )
                 (nextPhase
-                    (and (= ("HandCount" P1) 14) (= ("HandCount" P2) 14))
+                    (and (= ("HandCount" P1) 8) (= ("HandCount" P2) 8))
                     "Playing"
                 )
             )
@@ -419,7 +406,7 @@
                         (then ("Continue"))
                     )
                 )
-                (nextPhase ("AllPlayed") "Selection")
+                (nextPhase ("AllPlayed") "Dealing")
             )
         }
         
@@ -433,7 +420,7 @@
                     (= (var "Owner") 0)
                     (or (= (var "Prog") 0) (>= (var "Rounds") 299))
                 })
-                (result Draw)
+                (result Mover Draw)
             )
         })
     )
@@ -442,8 +429,8 @@
 (metadata
     (info
         {
-        (description "Israelis Hold'em is a backgammon variant in which the dice are replaced by a double-six domino set, and the tiles are dealt face-down at random instead of being drafted. Each deal starts with all 28 tiles; the server deals 8 secret tiles to each player and the other 12 tiles stay unused and secret.")
-        (rules "Standard backgammon board and starting position. PLAY: White starts the first play phase, and the starting player alternates after each re-deal. Alternating turns where each player chooses one tile from their hand and plays its steps before passing the turn.")
+        (description "Israelis Hold'em is a backgammon variant in which the dice are replaced by a double-six domino set, and the tiles are dealt face-down at random instead of being drafted. Each deal starts with all 28 tiles in three groups: A (7 doubles), B (6 zeros, (0,1) to (0,6)) and C (15 standard tiles). The game deals 8 secret tiles to each player: 2 random tiles from group A (sites 26..32), 2 from group B (sites 33..38) and 4 from group C (sites 39..53), without replacement. The other 12 tiles (3 from A, 2 from B, 7 from C) stay undealt and secret. After all 16 dealt tiles are played, all 28 tiles are put back and dealt again with the same quotas.")
+        (rules "Standard backgammon board and starting position. DEAL: automatic and random; each player receives exactly 2 doubles, 2 zeros and 4 standard tiles. PLAY: White starts the first play phase, and the starting player alternates after each re-deal. Alternating turns where each player chooses one tile from their hand and plays its steps before passing the turn. RE-DEAL: after 16 tiles (8 per player) are played, the played and undealt tiles are cleared and all 28 tiles are refilled for the next deal; the board stays as it is.")
         (source "Based on Backgammon.lud by Eric Piette (Ludii).")
         (id "76")
         (version "1.3.27")
