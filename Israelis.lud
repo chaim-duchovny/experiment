@@ -169,11 +169,11 @@
         ("EntryStepOK"
             (if (= (mapEntry "TX" #1) 0) (mapEntry "TY" #1) (mapEntry "TX" #1))
         )
-        (and
+        (and {
             (> (mapEntry "TX" #1) 0)
             (not (= (mapEntry "TX" #1) (mapEntry "TY" #1)))
             ("EntryStepOK" (mapEntry "TY" #1))
-        )
+        })
     )
 )
 
@@ -289,7 +289,8 @@
                 (set Var "StepsInRound" 0)
                 // Alternate first picker: if P1 (1) was first, make P2 (2) first, and vice versa
                 (set Var "FirstPicker" (if (= (var "FirstPicker") 2) 1 2))
-                (moveAgain)
+                // Keep the turn only if the mover is the one who should pick first; otherwise pass it
+                (if (= (var "FirstPicker") (mover)) (moveAgain))
             })
         )
     )
@@ -362,7 +363,6 @@
             (place "T160" 43) (place "T230" 44) (place "T240" 45) (place "T250" 46)
             (place "T260" 47) (place "T340" 48) (place "T350" 49) (place "T360" 50)
             (place "T450" 51) (place "T460" 52) (place "T560" 53)
-            (set Var "FirstPicker" 1)  // P1 starts with first pick in game 1
         })
         
         phases:{
@@ -394,11 +394,6 @@
                         )
                     )
                 )
-                (init
-                    (if (= 0 (var "FirstPicker"))
-                        (set Var "FirstPicker" 1)
-                    )
-                )
                 (nextPhase
                     (and (= ("HandCount" P1) 14) (= ("HandCount" P2) 14))
                     "Playing"
@@ -422,10 +417,10 @@
                 (result Mover Win)
             )
             (if (and ("AllPlayed") (= (var "StepsInRound") 0))
-                (result Draw)
+                (result Mover Draw)
             )
             (if (and ("AllPlayed") (>= (var "RoundCount") 300))
-                (result Draw)
+                (result Mover Draw)
             )
         })
     )
