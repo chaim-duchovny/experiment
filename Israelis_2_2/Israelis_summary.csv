@@ -1,0 +1,3 @@
+player_a,player_b,games,win_rate_a,draw_rate,loss_rate_a,final_elo_a,final_elo_b
+MCVS,RAVE,25,0.640,0.040,0.320,1240.7,1159.3
+RAVE,MCVS,25,0.360,0.120,0.520,1159.3,1240.7
