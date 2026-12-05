@@ -1,0 +1,500 @@
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.100
+Recent win-rate (last 200)  : 0.100
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.100
+Recent win-rate (last 200)  : 0.100
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.700
+Recent win-rate (last 200)  : 0.700
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 20
+Early win-rate (first 300)  : 0.550
+Recent win-rate (last 200)  : 0.550
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 30
+Early win-rate (first 300)  : 0.467
+Recent win-rate (last 200)  : 0.467
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 40
+Early win-rate (first 300)  : 0.525
+Recent win-rate (last 200)  : 0.525
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 50
+Early win-rate (first 300)  : 0.580
+Recent win-rate (last 200)  : 0.580
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 60
+Early win-rate (first 300)  : 0.600
+Recent win-rate (last 200)  : 0.600
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 70
+Early win-rate (first 300)  : 0.614
+Recent win-rate (last 200)  : 0.614
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 80
+Early win-rate (first 300)  : 0.613
+Recent win-rate (last 200)  : 0.613
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.700
+Recent win-rate (last 200)  : 0.700
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 20
+Early win-rate (first 300)  : 0.800
+Recent win-rate (last 200)  : 0.800
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 30
+Early win-rate (first 300)  : 0.767
+Recent win-rate (last 200)  : 0.767
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 40
+Early win-rate (first 300)  : 0.750
+Recent win-rate (last 200)  : 0.750
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 50
+Early win-rate (first 300)  : 0.740
+Recent win-rate (last 200)  : 0.740
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 60
+Early win-rate (first 300)  : 0.733
+Recent win-rate (last 200)  : 0.733
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 70
+Early win-rate (first 300)  : 0.700
+Recent win-rate (last 200)  : 0.700
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 80
+Early win-rate (first 300)  : 0.675
+Recent win-rate (last 200)  : 0.675
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 90
+Early win-rate (first 300)  : 0.689
+Recent win-rate (last 200)  : 0.689
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 100
+Early win-rate (first 300)  : 0.690
+Recent win-rate (last 200)  : 0.690
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 110
+Early win-rate (first 300)  : 0.627
+Recent win-rate (last 200)  : 0.627
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 120
+Early win-rate (first 300)  : 0.608
+Recent win-rate (last 200)  : 0.608
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 130
+Early win-rate (first 300)  : 0.562
+Recent win-rate (last 200)  : 0.562
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 140
+Early win-rate (first 300)  : 0.536
+Recent win-rate (last 200)  : 0.536
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 150
+Early win-rate (first 300)  : 0.507
+Recent win-rate (last 200)  : 0.507
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.500
+Recent win-rate (last 200)  : 0.500
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 20
+Early win-rate (first 300)  : 0.650
+Recent win-rate (last 200)  : 0.650
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 30
+Early win-rate (first 300)  : 0.633
+Recent win-rate (last 200)  : 0.633
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 40
+Early win-rate (first 300)  : 0.550
+Recent win-rate (last 200)  : 0.550
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 50
+Early win-rate (first 300)  : 0.560
+Recent win-rate (last 200)  : 0.560
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 60
+Early win-rate (first 300)  : 0.550
+Recent win-rate (last 200)  : 0.550
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 70
+Early win-rate (first 300)  : 0.571
+Recent win-rate (last 200)  : 0.571
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 80
+Early win-rate (first 300)  : 0.575
+Recent win-rate (last 200)  : 0.575
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 90
+Early win-rate (first 300)  : 0.556
+Recent win-rate (last 200)  : 0.556
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 100
+Early win-rate (first 300)  : 0.560
+Recent win-rate (last 200)  : 0.560
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 110
+Early win-rate (first 300)  : 0.536
+Recent win-rate (last 200)  : 0.536
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 120
+Early win-rate (first 300)  : 0.500
+Recent win-rate (last 200)  : 0.500
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 130
+Early win-rate (first 300)  : 0.492
+Recent win-rate (last 200)  : 0.492
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 140
+Early win-rate (first 300)  : 0.464
+Recent win-rate (last 200)  : 0.464
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 150
+Early win-rate (first 300)  : 0.433
+Recent win-rate (last 200)  : 0.433
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.600
+Recent win-rate (last 200)  : 0.600
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 20
+Early win-rate (first 300)  : 0.700
+Recent win-rate (last 200)  : 0.700
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 30
+Early win-rate (first 300)  : 0.633
+Recent win-rate (last 200)  : 0.633
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 40
+Early win-rate (first 300)  : 0.550
+Recent win-rate (last 200)  : 0.550
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 50
+Early win-rate (first 300)  : 0.560
+Recent win-rate (last 200)  : 0.560
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 10
+Early win-rate (first 300)  : 0.700
+Recent win-rate (last 200)  : 0.700
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 20
+Early win-rate (first 300)  : 0.650
+Recent win-rate (last 200)  : 0.650
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 30
+Early win-rate (first 300)  : 0.600
+Recent win-rate (last 200)  : 0.600
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 40
+Early win-rate (first 300)  : 0.600
+Recent win-rate (last 200)  : 0.600
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
+========== MCVS Learning Report ==========
+Games so far               : 50
+Early win-rate (first 300)  : 0.580
+Recent win-rate (last 200)  : 0.580
+Avg SimWin on played moves : 0.000
+Search concentration       : 0.0  (lower = more focused)
+-------------------------------------------
+Phase: early / cold-start (expect near-UCT behaviour)
+===========================================
+
